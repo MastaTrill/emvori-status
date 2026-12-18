@@ -1,7 +1,7 @@
 {
   "primary": "https://emvori-native.onrender.com",
   "fallback": "",
-  "updatedAt": "2026-12-17T18:21:46.000Z",
-  "ready": true,
-  "reason": "Render standalone origin live; anonymous health endpoint reports ready on the current production deploy. Second-vendor fallback not deployed. AppDeploy/nip.io are legacy overlay shells, not fallback."
+  "updatedAt": "2026-12-18T18:06:34.000Z",
+  "ready": false,
+  "reason": "Scheduled probe could not confirm the primary origin healthy after retries. Second-vendor fallback not deployed."
 }
